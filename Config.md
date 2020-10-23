@@ -14,3 +14,5 @@ Most config values should be self explanatory but here is still an overview what
 | claimDisplayTime | Time in ticks to display any claims triggered by any means. default 1000 |
 | permissionLevel | Permission level to execute admin commands. default 2 |
 | enableLogs | Enable various logging messages. default false |
+
+Since flan is server side the lang config is server side too.
