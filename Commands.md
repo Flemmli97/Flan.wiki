@@ -24,7 +24,7 @@ transferClaim <player>: gives ownership of the claim to the specified player. on
 
 addClaim <x y z> <x y z>: creates a claim with the given positions. same as using the claim tool
 
-editPermission global | (group <name>) <permission> true | false | default: sets global/group permissions. Also editable via the claim menu (for group perm left click on the group in the menu)
+editPermission global | (group <name>) <permission> true | false | default: sets global/group permissions. Also editable via the claim menu (for group perm right click on the group in the menu)
 
  
 
