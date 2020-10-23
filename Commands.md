@@ -16,15 +16,15 @@ list: lists all claims you have. if op also gives ability to list other players 
 
 switchMode: switch between normal and subclaim mode
 
-group add|remove <name> : adds/removes the group with that name
+group add|remove <name> : adds/removes the group with that name. Also editable via the claim menu.
 
-group players add|remove <player> [overwrite]: adds/remove a player to the group. if overwrite then will overwrite the players current group else does nothing
+group players add|remove <player> [overwrite]: adds/remove a player to the group. if overwrite then will overwrite the players current group else does nothing. Also editable via the claim menu.
 
 transferClaim <player>: gives ownership of the claim to the specified player. only works if you're the claim owner
 
 addClaim <x y z> <x y z>: creates a claim with the given positions. same as using the claim tool
 
-editPermission global | (group <name>) <permission> true | false | default: sets global/group permissions
+editPermission global | (group <name>) <permission> true | false | default: sets global/group permissions. Also editable via the claim menu (for group perm left click on the group in the menu)
 
  
 
