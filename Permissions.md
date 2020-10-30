@@ -1,0 +1,2 @@
+Flan offers various toggable permissions for claim. For the list of permission see 
+[Flan Permissions](https://github.com/Flemmli97/Flan/blob/master/src/main/java/com/flemmli97/flan/claim/EnumPermission.java)
