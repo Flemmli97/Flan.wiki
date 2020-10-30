@@ -40,7 +40,7 @@ Example value:
       "OPENCONTAINER": false,
       "HURTPLAYER": false
     },
-    "minecraft:nether": {
+    "minecraft:the_nether": {
       "DOOR": false
     }
   }
