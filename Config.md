@@ -13,6 +13,35 @@ Most config values should be self explanatory but here is still an overview what
 | inspectionItem | Item to inspect a block. default minecraft:stick |
 | claimDisplayTime | Time in ticks to display any claims triggered by any means. default 1000 |
 | permissionLevel | Permission level to execute admin commands. default 2 |
+| globalDefaultPerms | Define per world permission that apply globally here. See below for more information |
 | enableLogs | Enable various logging messages. default false |
 
 Since flan is server side the lang config is server side too.
+
+### Global Permission
+Version 1.1.0+ offer the option to define permissions per world that will be applied globally regardless of claims with only exception of admin claims.
+If a permission is defined as global that permission will be checked before individual claim permission and claim permission will be ignored. This makes it e.g. possible to disable PvP on the server and allow it only in admin defined areas.
+To define global permission edit your the globalDefaulPerms in your config to something like this:
+
+```json
+"globalDefaultPerms": {
+    "<dimension key>": {
+      "<permission name>": false|true
+      ...
+    }
+    ...
+  }
+```
+
+Example value:
+```json
+"globalDefaultPerms": {
+    "minecraft:overworld": {
+      "OPENCONTAINER": false,
+      "HURTPLAYER": false
+    },
+    "minecraft:nether": {
+      "DOOR": false
+    }
+  }
+```
