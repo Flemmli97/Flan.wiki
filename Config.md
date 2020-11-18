@@ -7,6 +7,7 @@ Most config values should be self explanatory but here is still an overview what
 | ticksForNextBlock | Time in ticks it take to get one claim block. default 1200. Resets if player relogs |
 | minClaimsize | Minimum blocks for a claim to be created. default 100 |
 | defaultClaimDepth | Initial depth of a claim. default 10 |
+| lenientBlockEntityCheck | If false every tile entity defaults to the OPENCONTAINER flag. If true only inventory type tile entitys count towards it. default false |
 | blacklistedWorlds | List of worlds to disable claiming. default [] |
 | worldWhitelist | Change blacklist to whitelist. default false |
 | claimingItem | Specify the claiming item. default minecraft:golden_hoe |
