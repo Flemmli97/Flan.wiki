@@ -10,6 +10,7 @@ Most config values should be self explanatory but here is still an overview what
 | lenientBlockEntityCheck | If false every tile entity defaults to the OPENCONTAINER flag. If true only inventory type tile entitys count towards it. default false |
 | blacklistedWorlds | List of worlds to disable claiming. default [] |
 | worldWhitelist | Change blacklist to whitelist. default false |
+| allowMobSpawnToggle | Allows claims to turn mobspawning on/off |
 | claimingItem | Specify the claiming item. default minecraft:golden_hoe |
 | inspectionItem | Item to inspect a block. default minecraft:stick |
 | claimDisplayTime | Time in ticks to display any claims triggered by any means. default 1000 |
