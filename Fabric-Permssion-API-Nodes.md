@@ -7,7 +7,7 @@ Following permission nodes are added (Most are for the commands):
 |-----|:------|
 flan.command.reload | Reload command
 flan.command.read.griefprevention | Griefprevention reading command
-flan.claim.create | Permission to create claims (command included)
+flan.claim.create | Permission to create claims (tool + command)
 flan.command.menu | Menu command
 flan.command.info | Info command
 flan.command.transfer | Transfer command
