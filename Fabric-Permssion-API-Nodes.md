@@ -1,0 +1,27 @@
+Version 1.2.3+ Supports the Fabric Permission API ()
+Note that this mod does not add any means of giving players permission nodes. You would need to find a mod that allows for that.
+
+Following permission nodes are added (Most are for the commands):
+
+|Node | Description |
+|-----|:------|
+flan.command.reload | Reload command
+flan.command.read.griefprevention | Griefprevention reading command
+flan.claim.create | Permission to create claims (command included)
+flan.command.menu | Menu command
+flan.command.info | Info command
+flan.command.transfer | Transfer command
+flan.command.delete | Claim delete command
+flan.command.delete.all | Delete all command
+flan.command.delete.sub | Delete subclaims command
+flan.command.delete.sub.all | Delete all subclaims command
+flan.command.list | List claims command
+flan.command.list.all | List all claims command
+flan.command.claim.mode | Switch mode command
+flan.command.admin.mode | Switch admin mode command
+flan.command.admin.claim | Toggle admin claim command
+flan.command.admin.list |  List claims command (Admins)
+flan.command.admin.delete | Admin delete command
+flan.command.admin.give | Give claimblocks command
+flan.command.group | Edit groups command
+flan.command.permission | Edit permissions command
