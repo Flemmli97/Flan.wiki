@@ -17,6 +17,7 @@ Most config values should be self explanatory but here is still an overview what
 | permissionLevel | Permission level to execute admin commands. default 2 |
 | globalDefaultPerms | Define per world permission that apply globally here. See below for more information |
 | enableLogs | Enable various logging messages. default false |
+| defaultGroups | Set default permission groups each claim will have. The default value should be pretty self explanatory
 
 Since flan is server side the lang config is server side too.
 
