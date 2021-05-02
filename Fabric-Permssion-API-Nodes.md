@@ -25,3 +25,4 @@ flan.command.admin.delete | Admin delete command
 flan.command.admin.give | Give claimblocks command
 flan.command.group | Edit groups command
 flan.command.permission | Edit permissions command
+flan.command.flan.command.personal | Personal Groups GUI command
