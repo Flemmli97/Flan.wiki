@@ -2,6 +2,7 @@
 
 |Command | Description
 |----|:----|
+help <page> | (For now) Shows all available commands
 menu| when standing in a claim you have permissions for opens the claim menu
 claimInfo| prints infos about the claim you're standing in
 delete| deletes the current claim
@@ -14,8 +15,8 @@ group add\|remove \<name\> | adds/removes the group with that name. Also editabl
 group players add\|remove \<player\> [overwrite]| adds/remove a player to the group. if overwrite then will overwrite the players current group else does nothing. Also editable via the claim menu.
 transferClaim \<player\>| gives ownership of the claim to the specified player. only works if you're the claim owner
 addClaim \<x y z\> \<x y z\>| creates a claim with the given positions. same as using the claim tool
-editPermission global \| (group \<name\>) <permission> true \| false \| default| sets global/group permissions. Also editable via the claim menu (for group perm right click on the group in the menu)
-
+permission {global \| (group \<name\>) \| (personal \<name\>)} <permission> true \| false \| default| sets global/group/personal permissions. Also editable via the claim menu (for group perm right click on the group in the menu)
+personalGroups | Opens the gui to edit personal groups
  
 
 ## Admincommands (in form /flan <command> too):
