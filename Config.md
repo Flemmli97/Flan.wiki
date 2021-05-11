@@ -37,7 +37,7 @@ To define global permission edit your the globalDefaulPerms in your config to so
   }
 ```
 
-Example value:
+Example value (players will never be able to open containers and hurt each other in the overworld. In the nether they will not be able to open doors and always are able to use anvils):
 ```json
 "globalDefaultPerms": {
     "minecraft:overworld": {
