@@ -45,7 +45,8 @@ Example value:
       "HURTPLAYER": false
     },
     "minecraft:the_nether": {
-      "DOOR": false
+      "DOOR": false,
+      "ANVIL": true
     }
   }
 ```
