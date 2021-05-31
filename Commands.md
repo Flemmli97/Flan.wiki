@@ -17,7 +17,8 @@ transferClaim \<player\>| gives ownership of the claim to the specified player. 
 addClaim \<x y z\> \<x y z\>| creates a claim with the given positions. same as using the claim tool
 permission {global \| (group \<name\>) \| (personal \<name\>)} <permission> true \| false \| default| sets global/group/personal permissions. Also editable via the claim menu (for group perm right click on the group in the menu)
 personalGroups | Opens the gui to edit personal groups
- 
+sellBlocks <amount> | Sells <amount> claimblocks 
+buyBlocks <amount> | Buys <amount> claimblocks 
 
 ## Admincommands (in form /flan <command> too):
 
