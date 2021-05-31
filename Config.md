@@ -18,6 +18,8 @@ Most config values should be self explanatory but here is still an overview what
 | globalDefaultPerms | Define per world permission that apply globally here. See below for more information |
 | enableLogs | Enable various logging messages. default false |
 | defaultGroups | Set default permission groups each claim will have. The default value should be pretty self explanatory
+| sellPrice | Define sell price of one claim block. Needs gunpowder currency mod. -1 = Disabled
+| buyPrice | Define buy price of one claim block. Needs gunpowder currency mod. -1 = Disabled
 
 Since flan is server side the lang config is server side too.
 
