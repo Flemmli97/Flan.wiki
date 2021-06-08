@@ -19,6 +19,7 @@ permission {global \| (group \<name\>) \| (personal \<name\>)} <permission> true
 personalGroups | Opens the gui to edit personal groups
 sellBlocks <amount> | Sells <amount> claimblocks 
 buyBlocks <amount> | Buys <amount> claimblocks 
+trapped | If in a claim not owned by the player attempts to teleport the player out of it after 5 seconds
 
 ## Admincommands (in form /flan <command> too):
 
