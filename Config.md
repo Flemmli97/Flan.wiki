@@ -26,7 +26,7 @@ Since flan is server side the lang config is server side too.
 ### Global Permission
 Version 1.1.0+ offer the option to define permissions per world that will be applied globally regardless of claims with only exception of admin claims.
 
-If a permission is defined as global that permission will be checked before individual claim permission and claim permission will be ignored. This makes it e.g. possible to disable PvP on the server and allow it only in admin defined areas.
+If a permission is defined as global that permission will be checked before individual claim permission and claim permission will be ignored. This makes it e.g. possible to disable PvP on the server and allow it only in admin defined areas.\n
 For the MOBSPAWN permission to work allowMobSpawnToggle needs to be true (only for version 1.4.0 below).
 To specify every dimension use "*" instead of "<dimension key>".
 
