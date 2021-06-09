@@ -1,4 +1,4 @@
-Version 1.2.3+ Supports the Fabric Permission API ()
+Version 1.2.3+ Supports the Fabric Permission API (used by Luckperms)
 Note that this mod does not add any means of giving players permission nodes. You would need to find a mod that allows for that.
 
 Following permission nodes are added (Most are for the commands):
