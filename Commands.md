@@ -17,8 +17,8 @@ transferClaim \<player\> | Gives ownership of the claim to the specified player.
 addClaim \<x y z\> \<x y z\> | Creates a claim with the given positions. same as using the claim tool
 permission {global \| (group \<name\>) \| (personal \<name\>)} <permission> true \| false \| default | Sets global/group/personal permissions. Also editable via the claim menu (for group perm right click on the group in the menu)
 personalGroups | Opens the gui to edit personal groups
-sellBlocks <amount> | Sells <amount> claimblocks 
-buyBlocks <amount> | Buys <amount> claimblocks 
+sellBlocks \<amount\> | Sells <amount> claimblocks 
+buyBlocks \<amount\> | Buys <amount> claimblocks 
 trapped | If in a claim not owned by the player attempts to teleport the player out of it after 5 seconds
 unlockDrops | Unlocks dropped items from death so other players can pick them up too
 
