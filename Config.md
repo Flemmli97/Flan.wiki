@@ -28,28 +28,35 @@ Version 1.1.0+ offer the option to define permissions per world that will be app
 If a permission is defined as global that permission will be checked before individual claim permission and claim permission will be ignored. This makes it e.g. possible to disable PvP on the server and allow it only in admin defined areas.
 For the MOBSPAWN permission to work allowMobSpawnToggle needs to be true (only for version 1.4.0 below).
 To specify every dimension use "*" instead of "<dimension key>".
+For version <= 1.4.0 only false and true are accepted.
+ALLTRUE and ALLTRUE override claim permission meaning if that is used that permission will be applied to the whole world while
+FALSE and TRUE only apply to outside claims.
+Admins using /flan adminMode are excempted from this.
 To define global permission edit your the globalDefaulPerms in your config to something like this:
 
 ```json
 "globalDefaultPerms": {
     "<dimension key>": {
-      "<permission name>": false|true
+      "<permission name>": ALLFALSE|ALLTRUE|FALSE|TRUE
       ...
     }
     ...
   }
 ```
 
-Example value (players will never be able to open containers and hurt each other in the overworld. In the nether they will not be able to open doors and always are able to use anvils):
+Example value here.
+Players will never be able to open containers and hurt each other in the overworld and explosions are disabled unless a claim allows it. 
+In the nether they will not be able to open doors and will always are able to use anvils:
 ```json
 "globalDefaultPerms": {
     "minecraft:overworld": {
-      "OPENCONTAINER": false,
-      "HURTPLAYER": false
+      "OPENCONTAINER": ALLFALSE,
+      "HURTPLAYER": ALLFALSE,
+      "EXPLOSIONS": FALSE
     },
     "minecraft:the_nether": {
-      "DOOR": false,
-      "ANVIL": true
+      "DOOR": ALLFALSE,
+      "ANVIL": ALLTRUE
     }
   }
 ```
