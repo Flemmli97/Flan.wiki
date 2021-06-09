@@ -20,15 +20,16 @@ personalGroups | Opens the gui to edit personal groups
 sellBlocks <amount> | Sells <amount> claimblocks 
 buyBlocks <amount> | Buys <amount> claimblocks 
 trapped | If in a claim not owned by the player attempts to teleport the player out of it after 5 seconds
+unlockDrops | Unlocks dropped items from death so other players can pick them up too
 
 ## Admincommands (in form /flan <command> too):
 
 |Command | Description
 |----|:----|
-reload| reloads the config ingame
-adminMode| switches to admin mode ignoring all claims
-readGriefPreventionData| parses data from the GriefPrevention plugin to Flan
-setAdminClaim| sets a claim to an admin claim
-listAdminClaim| lists all admin claims in the current world
-adminDelete [all \<player\>]| force deletes the current claim or deletes all claims from the specified player
-giveClaimBlocks \<amount\>| gives a player additional claim blocks
+reload | Reloads the config ingame
+adminMode | Switches to admin mode ignoring all claims
+readGriefPrevention | Parses data from the GriefPrevention plugin to Flan
+setAdminClaim | Sets a claim to an admin claim
+listAdminClaims | Lists all admin claims in the current world
+adminDelete [all \<player\>] | Force deletes the current claim or deletes all claims from the specified player
+giveClaimBlocks \<amount\> | Gives a player additional claim blocks
