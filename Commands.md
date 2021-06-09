@@ -2,7 +2,7 @@
 
 |Command | Description
 |----|:----|
-help \<page\> \| (cmd <command>) | Shows all available commands or info for the given command
+help \<page\> \| (cmd \<command\>) | Shows all available commands or info for the given command
 menu | When standing in a claim you have permissions for opens the claim menu
 claimInfo | Prints infos about the claim you're standing in
 delete | Deletes the current claim
