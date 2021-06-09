@@ -9,6 +9,8 @@ flan.command.reload | Reload command
 flan.command.read.griefprevention | Griefprevention reading command
 flan.claim.create | Permission to create claims (tool + command)
 flan.command.menu | Menu command
+flan.command.trapped | Trapped command
+flan.command.flan.command.personal | Personal Groups GUI command
 flan.command.info | Info command
 flan.command.transfer | Transfer command
 flan.command.delete | Claim delete command
@@ -25,4 +27,6 @@ flan.command.admin.delete | Admin delete command
 flan.command.admin.give | Give claimblocks command
 flan.command.group | Edit groups command
 flan.command.permission | Edit permissions command
-flan.command.flan.command.personal | Personal Groups GUI command
+flan.command.buy | Buy claimblocks command
+flan.command.sell | Sell claimblocks command
+flan.command.unlock.all | Unlock other player death drops command
