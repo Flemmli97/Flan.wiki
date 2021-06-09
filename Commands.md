@@ -3,19 +3,19 @@
 |Command | Description
 |----|:----|
 help <page> | (For now) Shows all available commands
-menu| when standing in a claim you have permissions for opens the claim menu
-claimInfo| prints infos about the claim you're standing in
-delete| deletes the current claim
-deleteAll| deletes all your claims (you need to double type to confirm it so no accidents)
-deleteSubClaim| deletes the current subclaim
-deleteAllSubClaims| deletes all subclaim of the current claim
-list| lists all claims you have. if op also gives ability to list other players claims
-switchMode| switch between normal and subclaim mode
-group add\|remove \<name\> | adds/removes the group with that name. Also editable via the claim menu.
-group players add\|remove \<player\> [overwrite]| adds/remove a player to the group. if overwrite then will overwrite the players current group else does nothing. Also editable via the claim menu.
-transferClaim \<player\>| gives ownership of the claim to the specified player. only works if you're the claim owner
-addClaim \<x y z\> \<x y z\>| creates a claim with the given positions. same as using the claim tool
-permission {global \| (group \<name\>) \| (personal \<name\>)} <permission> true \| false \| default| sets global/group/personal permissions. Also editable via the claim menu (for group perm right click on the group in the menu)
+menu | When standing in a claim you have permissions for opens the claim menu
+claimInfo | Prints infos about the claim you're standing in
+delete | Deletes the current claim
+deleteAll | Deletes all your claims (you need to double type to confirm it so no accidents)
+deleteSubClaim | Deletes the current subclaim
+deleteAllSubClaims | Deletes all subclaim of the current claim
+list | Lists all claims you have. if op also gives ability to list other players claims
+switchMode | Switch between normal and subclaim mode
+group add\|remove \<name\> | Adds/removes the group with that name. Also editable via the claim menu.
+group players add\|remove \<player\> [overwrite] | Adds/remove a player to the group. if overwrite then will overwrite the players current group else does nothing. Also editable via the claim menu.
+transferClaim \<player\> | Gives ownership of the claim to the specified player. only works if you're the claim owner
+addClaim \<x y z\> \<x y z\> | Creates a claim with the given positions. same as using the claim tool
+permission {global \| (group \<name\>) \ | (personal \<name\>)} <permission> true \| false \| default | Sets global/group/personal permissions. Also editable via the claim menu (for group perm right click on the group in the menu)
 personalGroups | Opens the gui to edit personal groups
 sellBlocks <amount> | Sells <amount> claimblocks 
 buyBlocks <amount> | Buys <amount> claimblocks 
