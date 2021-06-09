@@ -1,2 +1,2 @@
 Flan offers various toggable permissions for claim. For the list of permission see 
-[Flan Permissions](https://github.com/Flemmli97/Flan/blob/master/src/main/java/com/flemmli97/flan/api/PermissionRegistry.java)
+[Flan Permissions](https://github.com/Flemmli97/Flan/blob/master/src/main/java/io/github/flemmli97/flan/api/PermissionRegistry.java)
