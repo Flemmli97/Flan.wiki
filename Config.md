@@ -20,6 +20,8 @@ Most config values should be self explanatory but here is still an overview what
 | defaultGroups | Set default permission groups each claim will have. The default value should be pretty self explanatory
 | sellPrice | Define sell price of one claim block. Needs gunpowder currency mod. -1 = Disabled
 | buyPrice | Define buy price of one claim block. Needs gunpowder currency mod. -1 = Disabled
+| blockEntityTagIgnore | Add keys here that when a blockentity contains that key it will be ignored for permission check. Only the base will be considered: If A,B are NBT and A={Foo=1} and B={Nested:{Foo=2}} and the config contains "Foo" then only A will be detected.
+| entityTagIgnore | Add keys here that when an entities scoreboard tags contains that key it will be ignored for permission check.
 
 Since flan is server side the lang config is server side too.
 
