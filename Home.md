@@ -22,7 +22,7 @@ To check if a block is claimed you can use the inspect tool (default is a stick)
 
 ### Customizing claims
 
-With your newly created claim you can your belongings should now be safe from other players. But there is a lot more to it
+With your newly created claim your belongings should now be safe from other players. But there is a lot more to it
 than just that. Standing in a claim and typing /flan menu a gui will open with following options:
 - Edit Global Permissions
 - Edit Group Permissions
@@ -45,7 +45,7 @@ You can create a group by simply clicking on the anvil.
 <img src="https://imgur.com/4WXfQH3.png" width="512" />
 <img src="https://imgur.com/OfMinFD.png" width="512" />
 
-To add players to a group left click on the group while right clicking opens up the permission gui of that group
+To add players to a group left click on the group while right clicking opens up the permission gui of that group.
 
 ### Subclaims
 
