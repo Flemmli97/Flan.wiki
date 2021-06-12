@@ -20,6 +20,8 @@ Alternatively you can also use the command /flan addClaim to do that if by some 
 
 To check if a block is claimed you can use the inspect tool (default is a stick).
 
+<img src="https://imgur.com/ofPzDwH.png" width="512" />
+
 ### Customizing claims
 
 With your newly created claim your belongings should now be safe from other players. But there is a lot more to it
@@ -55,7 +57,6 @@ To create a subclaim switch to subclaim mode via /flan switchMode. Then use your
 Opening the subclaim menu and editing subclaim permissions requires you to be in subclaim mode too.
 
 <img src="https://imgur.com/NiPmIv2.png" width="512" />
-<img src="https://imgur.com/ofPzDwH.png" width="512" />
 <img src="https://imgur.com/DOp8i62.png" width="512" />
 
 ### Personal groups
