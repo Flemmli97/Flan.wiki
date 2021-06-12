@@ -47,7 +47,7 @@ You can create a group by simply clicking on the anvil.
 
 To add players to a group left click on the group while right clicking opens up the permission gui of that group
 
-## Subclaims
+### Subclaims
 
 A subclaim is a claim inside a claim. Subclaims have their own permission and group sets that override the parent claim they are in (no you cannot create a subclaim inside a subclaim).
 Subclaim permissions have an additional value "default" instead of just true and false which simply redirects that permission back to the parent claim.
@@ -58,7 +58,7 @@ Opening the subclaim menu and editing subclaim permissions requires you to be in
 <img src="https://imgur.com/ofPzDwH.png" width="512" />
 <img src="https://imgur.com/DOp8i62.png" width="512" />
 
-## Personal groups
+### Personal groups
 
 The 2 predefined groups of a new claim can be overwritten. This is achieved via so called personal groups.
 Personal groups are playerbound groups to ease in the creation of claim groups so you don't need to define the same group for
@@ -66,6 +66,6 @@ each claim everytime.
 Use /flan personalGroups to open up the personal group gui to edit your personal groups. The gui is operated the same as the normal claim group gui.
 If you have defined at least one group the default predefined groups will not be applied to new claims anymore.
 
-## But what if no like gui
+### But what if no like gui
 
 Everything you can do through the gui and tools can also be done through commands. Head over to the commands page to see how to.
