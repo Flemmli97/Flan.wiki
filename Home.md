@@ -18,6 +18,7 @@ Alternatively you can also use the command /flan addClaim to do that if by some 
 
 <img src="https://imgur.com/5LSevI4.png" width="512" />
 
+Resizing claim is done by right clicking on one corner of a claim and then on another block to set the new corner.
 To check if a block is claimed you can use the inspect tool (default is a stick).
 
 <img src="https://imgur.com/ofPzDwH.png" width="512" />
