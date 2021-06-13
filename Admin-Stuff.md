@@ -18,6 +18,6 @@ You can disable/enable permissions and make it so players are not able to change
 
 Admin claims are claims only admin can modify. They also don't abide by the locked permissions set in the configs and override those
 values. 
-
+\
 Use /flan setAdminClaim true to change a claim into an admin claim. Using false will change it back and give that claim to the
 person who executed that command.
