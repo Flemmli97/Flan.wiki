@@ -42,7 +42,7 @@ Flan offers various toggable permissions for claim. Here is the list of currentl
 | DROP | Allow the drop of items | 
 | PICKUP | Allow the pickup of items | 
 | FLIGHT | Allow non creative flight | 
-| CANSTAY | Allow player to enter your claim | 
+| CANSTAY | Allow players to enter your claim | 
 
 | Global Permissions Only        | Description           |
 | ------------- |:-------------:|
