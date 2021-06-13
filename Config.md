@@ -25,7 +25,7 @@ Most config values should be self explanatory but here is still an overview what
 | buyPrice | Define buy price of one claim block. Needs gunpowder currency mod. -1 = Disabled |
 | lockDrops | If drops should be locked for other players when a player dies |
 | dropTicks | Time in ticks drops will remain unlocked when a player uses the /flan unlockDrops command |
-| inactivityTime | Time in days a player has to be inactive for his claims to be deleted
+| inactivityTimeDays | Time in days a player has to be inactive for his claims to be deleted
 | inactivityBlocksMax | Maximum claimblocks a player can have for his claims to be deleted
 
 Since flan is server side the lang config is server side too.
