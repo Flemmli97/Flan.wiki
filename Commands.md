@@ -21,6 +21,9 @@ sellBlocks \<amount\> | Sells <amount> claimblocks
 buyBlocks \<amount\> | Buys <amount> claimblocks 
 trapped | If in a claim not owned by the player attempts to teleport the player out of it after 5 seconds
 unlockDrops | Unlocks dropped items from death so other players can pick them up too
+setHome | Standing in a claim with sufficient permission sets that claims home to the players position
+teleport self \| \(other <player>\) \(<claim name> \| <claim uuid>\) | Teleport to the given claims home position
+name self <name> | Sets the current claims name
 
 ## Admincommands (in form /flan <command> too):
 
