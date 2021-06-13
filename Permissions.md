@@ -1,2 +1,58 @@
-Flan offers various toggable permissions for claim. For the list of permission see 
-[Flan Permissions](https://github.com/Flemmli97/Flan/blob/master/src/main/java/io/github/flemmli97/flan/api/PermissionRegistry.java)
+Flan offers various toggable permissions for claim. Here is the list of currently implemented permissions:
+
+| Name        | Description           |
+| ------------- |:-------------:|
+| EDITCLAIM | Gives permission to edit (resize, delete...) the claim | 
+| EDITPERMS | Gives permission to change the claims permissions | 
+| BREAK | Permission to break blocks in the claim | 
+| PLACE | Permission to place blocks in the claim | 
+| OPENCONTAINER | Permission to open containers | (chest, furnace etc.) | 
+| ANVIL | Permission to use anvils | 
+| BED | Permission to use beds | 
+| BEACON | Permission to use beacons | 
+| DOOR | Permission to use doors | 
+| FENCEGATE | Permission to use fence gates | 
+| TRAPDOOR | Permission to use trapdoors | 
+| BUTTONLEVER | Permission to trigger levers and buttons | 
+| PRESSUREPLATE | Permission to trigger pressure plates | 
+| NOTEBLOCK | Permission to change noteblocks | 
+| REDSTONE | Permission to change redstone components | 
+| JUKEBOX | Permission to insert/take music discs | 
+| ENDERCHEST | Permission to use enderchests | 
+| ENCHANTMENT | Permission to use enchanting tables | 
+| ITEMFRAMEROTATE | Permission to rotate items in item frames | 
+| LECTERNTAKE | Permission to change books in a lectern | 
+| ENDCRYSTALPLACE | Permission to place end crystals | 
+| TARGETBLOCK | Permission to trigger target blocks | 
+| PROJECTILES | Permission to let shot projectiles | interact with blocks (e.g. arrow on button) | 
+| TRAMPLE | Permission to enable block trampling | (farmland, turtle eggs) | 
+| PORTAL | Permission to use nether portals | 
+| RAID | Permission to trigger raids in claim. Wont prevent raids (just) outside | 
+| BOAT | Permission to sit in boats | 
+| MINECART | Permission to sit in minecarts | 
+| BUCKET | Permission to take liquids with buckets | 
+| ENDERPEARL | Permission to use enderpearls | 
+| CHORUSFRUIT | Permission to eat chorus fruits | 
+| ANIMALINTERACT | Permission to interact with animals | (e.g. shearing sheeps) | 
+| HURTANIMAL | Permission to hurt animals | 
+| XP | Permission to pick up xp orbs | 
+| TRADING | Permission to trade with villagers | 
+| ARMORSTAND | Permission to interact with armor stands | 
+| BREAKNONLIVING | Permission to break things like minecarts or armor stands | 
+| DROP | Allow the drop of items | 
+| PICKUP | Allow the pickup of items | 
+| FLIGHT | Allow non creative flight | 
+| CANSTAY | Allow player to enter your claim | 
+
+| Global Permissions Only        | Description           |
+| ------------- |:-------------:|
+| HURTPLAYER | Permission to hurt other players | 
+| EXPLOSIONS | Toggle explosions in claim | 
+| WITHER | Toggle wither breaking blocks in claim | 
+| ENDERMAN | Allow enderman picking and placing blocks | 
+| SNOWGOLEM | Allow snowgolems snowlayer | 
+| FIRESPREAD | Toggle firespread in claim | 
+| WATERBORDER | Toggle water crossing claim borders | 
+| PISTONBORDER | Toggle piston pull/push across claim borders | 
+| MOBSPAWN | Prevent hostile mobspawn in claim | 
+| ANIMALSPAWN | Prevent other spawn in claim | 
