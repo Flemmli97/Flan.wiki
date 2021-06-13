@@ -7,3 +7,5 @@ Syntax for valid effects are \<potion id\>;\<amplifier\>
 
 e.g. minecraft:regeneration;1
 
+The ability to add potion effects is a permission so its possible to enable it for all players. 
+Keep in mind though that the potions are not restricted so this shouldn't be done in most of the cases.
