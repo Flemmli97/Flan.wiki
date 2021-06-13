@@ -4,6 +4,7 @@ Flan offers various toggable permissions for claim. Here is the list of currentl
 | ------------- |:-------------:|
 | EDITCLAIM | Gives permission to edit (resize, delete...) the claim | 
 | EDITPERMS | Gives permission to change the claims permissions | 
+| EDITPOTIONS | Gives permission to edit the claims potion effect. Handle with care cause the potions are unrestricted |
 | BREAK | Permission to break blocks in the claim | 
 | PLACE | Permission to place blocks in the claim | 
 | OPENCONTAINER | Permission to open containers | (chest, furnace etc.) | 
@@ -43,6 +44,8 @@ Flan offers various toggable permissions for claim. Here is the list of currentl
 | PICKUP | Allow the pickup of items | 
 | FLIGHT | Allow non creative flight | 
 | CANSTAY | Allow players to enter your claim | 
+| TELEPORT | Allow player to teleport to your claim home position |
+| NOHUNGER | Disable hunger |
 
 | Global Permissions Only        | Description           |
 | ------------- |:-------------:|
