@@ -8,6 +8,7 @@ Flan offers various toggable permissions for claim. Here is the list of currentl
 | BREAK | Permission to break blocks in the claim | 
 | PLACE | Permission to place blocks in the claim | 
 | OPENCONTAINER | Permission to open containers | (chest, furnace etc.) | 
+| INTERACTBLOCK | Generic block interaction permission for all blocks not already covered |
 | ANVIL | Permission to use anvils | 
 | BED | Permission to use beds | 
 | BEACON | Permission to use beacons | 
@@ -27,6 +28,7 @@ Flan offers various toggable permissions for claim. Here is the list of currentl
 | TARGETBLOCK | Permission to trigger target blocks | 
 | PROJECTILES | Permission to let shot projectiles | interact with blocks (e.g. arrow on button) | 
 | TRAMPLE | Permission to enable block trampling | (farmland, turtle eggs) | 
+| FROSTWALKER | Permission to allow frostwalker in claims |
 | PORTAL | Permission to use nether portals | 
 | RAID | Permission to trigger raids in claim. Wont prevent raids (just) outside | 
 | BOAT | Permission to sit in boats | 
