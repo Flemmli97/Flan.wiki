@@ -1,6 +1,8 @@
 Version 1.2.3+ Supports the Fabric Permission API (used by Luckperms)
 Note that this mod does not add any means of giving players permission nodes. You would need to find a mod that allows for that.
 
+Version 1.6.0+ also supports FTBRanks.
+
 Following permission nodes are added (Most are for the commands):
 
 |Node | Description |
@@ -30,3 +32,4 @@ flan.command.permission | Edit permissions command
 flan.command.buy | Buy claimblocks command
 flan.command.sell | Sell claimblocks command
 flan.command.unlock.all | Unlock other player death drops command
+flan.claim.blocks.max | Only with FTBRanks atm: Defines the max claimblocks for a player. The new passive maximum claimblocks for a player is the maximum between this value and the config value
