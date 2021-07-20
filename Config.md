@@ -7,7 +7,8 @@ Most config values should be self explanatory but here is still an overview what
 | ticksForNextBlock | Time in ticks it take to get one claim block. default 1200. Resets if player relogs |
 | minClaimsize | Minimum blocks for a claim to be created. default 100 |
 | defaultClaimDepth | Initial depth of a claim. default 10 |
-| ignoredBlocks | Add block registry names here that should be ignored when doing permission checks (e.g. grave stones) |
+| ignoredBlocks | Add block registry names here that should be ignored when doing permission checks (e.g. grave stones). Also accepts modid so e.g. "minecraft" will ignore all blocks from minecraft |
+| ignoredEntities | Add entitiy registry names here that should be ignored when doing permission checks. Also accepts modid so e.g. "minecraft" will ignore all entities from minecraft |
 | lenientBlockEntityCheck | If false every tile entity defaults to the OPENCONTAINER flag. If true only inventory type tile entitys count towards it. default false |
 | blockEntityTagIgnore | Add keys here that when a blockentity contains that key it will be ignored for permission check. Only the base will be considered: If A,B are NBT and A={Foo=1} and B={Nested:{Foo=2}} and the config contains "Foo" then only A will be detected |
 | entityTagIgnore | Add keys here that when an entities scoreboard tags contains that key it will be ignored for permission check |
