@@ -1,5 +1,9 @@
 Flan has integration with following mods:
 
-Fabric Permission API/Luckperms: see [https://github.com/Flemmli97/Flan/wiki/Fabric-Permission-API-Nodes](https://github.com/Flemmli97/Flan/wiki/Fabric-Permission-API-Nodes) for permission nodes
+Permission mods. See [https://github.com/Flemmli97/Flan/wiki/Fabric-Permission-API-Nodes](https://github.com/Flemmli97/Flan/wiki/Fabric-Permission-API-Nodes) for permission nodes:  
+Fabric Permission API/Luckperms  
+FTBRanks
 
-Gunpowder currency: Purchase and selling of claimblocks
+Following currency mods are supported for purchase and selling of claimblocks:  
+[Gunpowder Currency](https://www.curseforge.com/minecraft/mc-mods/gunpowder-currency)  
+[Money and Sign Shops](https://www.curseforge.com/minecraft/mc-mods/dicemc-money-mod)
