@@ -61,3 +61,5 @@ Flan offers various toggable permissions for claim. Here is the list of currentl
 | PISTONBORDER | Toggle piston pull/push across claim borders | 
 | MOBSPAWN | Prevent hostile mobspawn in claim | 
 | ANIMALSPAWN | Prevent other spawn in claim | 
+| LIGHTNING | Allow lightning to affect claims e.g. set blocks on fireor affect animals (mobs are excluded) |
+| LOCKITEMS | If items should be locked on death |
