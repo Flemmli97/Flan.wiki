@@ -1,4 +1,4 @@
-Most config values should be self explanatory but here is still an overview what they do
+Most config values should be self explanatory but here is still an overview what they do (ver 1.6.6)
 
 | Name        | Description           |
 | ------------- |:-------------:|
@@ -6,28 +6,33 @@ Most config values should be self explanatory but here is still an overview what
 | maxClaimBlocks | Max claim blocks players can have with time. default 5000. Set to -1 to disable the need for claim blocks |
 | ticksForNextBlock | Time in ticks it take to get one claim block. default 1200. Resets if player relogs |
 | minClaimsize | Minimum blocks for a claim to be created. default 100 |
-| defaultClaimDepth | Initial depth of a claim. default 10 |
-| ignoredBlocks | Add block registry names here that should be ignored when doing permission checks (e.g. grave stones). Also accepts modid so e.g. "minecraft" will ignore all blocks from minecraft |
-| ignoredEntities | Add entitiy registry names here that should be ignored when doing permission checks. Also accepts modid so e.g. "minecraft" will ignore all entities from minecraft |
-| lenientBlockEntityCheck | If false every tile entity defaults to the OPENCONTAINER flag. If true only inventory type tile entitys count towards it. default false |
-| blockEntityTagIgnore | Add keys here that when a blockentity contains that key it will be ignored for permission check. Only the base will be considered: If A,B are NBT and A={Foo=1} and B={Nested:{Foo=2}} and the config contains "Foo" then only A will be detected |
-| entityTagIgnore | Add keys here that when an entities scoreboard tags contains that key it will be ignored for permission check |
+| defaultClaimDepth | Initial depth of a claim. Auto extends down if player builds below. default 10 |
+| maxClaims | Max amount of claims a player can have. default -1 |
 | blacklistedWorlds | List of worlds to disable claiming. default [] |
 | worldWhitelist | Change blacklist to whitelist. default false |
-| allowMobSpawnToggle | Allows claims to turn mobspawning on/off. Removed with 1.4.0+ |
 | claimingItem | Specify the claiming item. default minecraft:golden_hoe |
 | inspectionItem | Item to inspect a block. default minecraft:stick |
 | claimDisplayTime | Time in ticks to display any claims triggered by any means. default 1000 |
 | permissionLevel | Permission level to execute admin commands. default 2 |
+| sellPrice | Define sell price of one claim block. Needs a supported currency mod. -1 = Disabled |
+| buyPrice | Define buy price of one claim block. Needs a supported currency mod. -1 = Disabled |
+| lenientBlockEntityCheck | If false any block entity will be considered. If true only block entities with inventory will |
+| breakBlockBlacklist | Add block registry names here that should be ignored when breaking blocks (for e.g. grave stones). Also accepts modid so e.g. "minecraft" will ignore all blocks from minecraft |
+| interactBlockBlacklist | Add block registry names here that should be ignored when doing interacting with it (for e.g. grave stones). Also accepts modid so e.g. "minecraft" will ignore all blocks from minecraft |
+| breakBlockEntityTagBlacklist | Add keys here that when a blockentity contains that key it will be ignored during breaking permission check. Only the base will be considered: If A,B are NBT and A={Foo=1} and B={Nested:{Foo=2}} and the config contains "Foo" then only A will be detected |
+| interactBlockEntityTagBlacklist | Like above but for interaction
+| ignoredEntities | Add entitiy registry names here that should be ignored when doing permission checks. Also accepts modid so e.g. "minecraft" will ignore all entities from minecraft |
+| entityTagIgnore | Add keys here that when an entities scoreboard tags contains that key it will be ignored for permission check |
+| customItemPermission | Assign or override an item permission map so you could e.g. make it so enderpearls are assigned a different permission than currently. Syntax is <item/tag>-<permission>
+| customBlockPermission | Assign or override a block permission map. Syntax is <block/tag>-<permission>
+| dropTicks | Time in ticks drops will remain unlocked when a player uses the /flan unlockDrops command |
+| inactivityTimeDays | Time in days a player has to be inactive for his claims to be deleted |
+| inactivityBlocksMax | Maximum claimblocks a player can have for his claims to be deleted |
+| deletePlayerFile | If the player data will also be deleted due to inactivity |
+| bannedDeletionTime | After how many days since the ban the player and claim data will be deleted. |
 | defaultGroups | Set default permission groups each claim will have. The default value should be pretty self explanatory |
 | globalDefaultPerms | Define per world permission that apply globally here. See below for more information |
 | enableLogs | Enable various logging messages. default false |
-| sellPrice | Define sell price of one claim block. Needs gunpowder currency mod. -1 = Disabled |
-| buyPrice | Define buy price of one claim block. Needs gunpowder currency mod. -1 = Disabled |
-| lockDrops | If drops should be locked for other players when a player dies |
-| dropTicks | Time in ticks drops will remain unlocked when a player uses the /flan unlockDrops command |
-| inactivityTimeDays | Time in days a player has to be inactive for his claims to be deleted
-| inactivityBlocksMax | Maximum claimblocks a player can have for his claims to be deleted
 
 Since flan is server side the lang config is server side too.
 
