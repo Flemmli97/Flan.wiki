@@ -32,4 +32,7 @@ flan.command.permission | Edit permissions command
 flan.command.buy | Buy claimblocks command
 flan.command.sell | Sell claimblocks command
 flan.command.unlock.all | Unlock other player death drops command
+flan.command.home | Permission to set a claims home
+flan.command.teleport | Permission to teleport to a claims home
 flan.claim.blocks.max | Only with FTBRanks atm: Defines the max claimblocks for a player. The new passive maximum claimblocks for a player is the maximum between this value and the config value
+flan.claims.amount | Only with FTBRanks atm: Defines max claims for a player
