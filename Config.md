@@ -23,8 +23,8 @@ Most config values should be self explanatory but here is still an overview what
 | interactBlockEntityTagBlacklist | Like above but for interaction
 | ignoredEntities | Add entitiy registry names here that should be ignored when doing permission checks. Also accepts modid so e.g. "minecraft" will ignore all entities from minecraft |
 | entityTagIgnore | Add keys here that when an entities scoreboard tags contains that key it will be ignored for permission check |
-| customItemPermission | Assign or override an item permission map so you could e.g. make it so enderpearls are assigned a different permission than currently. Syntax is <item/tag>-<permission>
-| customBlockPermission | Assign or override a block permission map. Syntax is <block/tag>-<permission>
+| customItemPermission | Assign or override an item permission map so you could e.g. make it so enderpearls are assigned a different permission than currently. Syntax is \<item/tag\>-\<permission\>
+| customBlockPermission | Assign or override a block permission map. Syntax is \<block/tag\>-\<permission\>
 | dropTicks | Time in ticks drops will remain unlocked when a player uses the /flan unlockDrops command |
 | inactivityTimeDays | Time in days a player has to be inactive for his claims to be deleted |
 | inactivityBlocksMax | Maximum claimblocks a player can have for his claims to be deleted |
