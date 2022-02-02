@@ -79,7 +79,7 @@ In the nether they will not be able to open doors and will always are able to us
 
 ### Buy/Sell Handler:
 
-For `buyType/sellType` there are 3 types you can specify:
+For `buyType/sellType` there are 3 types you can specify:  
 `MONEY`: This needs a compatible currency mod installed  
 `ITEM`: Uses an item to buy/sell claimblocks. Specified with the "ingredient" value. Uses vanilla Ingredient so if you dont know how to do it look at vanilla recipe examples.  
 `XP`: Uses xp points (not levels) to buy/sell claimblocks.  
