@@ -84,7 +84,7 @@ For `buyType/sellType` there are 3 types you can specify:
 `ITEM`: Uses an item to buy/sell claimblocks. Specified with the "ingredient" value. Uses vanilla Ingredient so if you dont know how to do it look at vanilla recipe examples.  
 `XP`: Uses xp points (not levels) to buy/sell claimblocks.  
 
-`buyValue/sellValue`: How much "currency" a claimblock is worth. The final payment will be multiplied by `this * \<amount of claimblocks\>`  
+`buyValue/sellValue`: How much "currency" a claimblock is worth. The final payment will be multiplied by `this * <amount of claimblocks>`  
 For buying the final amount to pay is rounded up if its not money.  
 So if you have a buyValue of 0.5 and you are buying 5 claimblocks which would result in a payment of 2.5 you would need to pay e.g. 3 diamonds for it.  
 For selling the final amount is rounded down if its not money.  
