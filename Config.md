@@ -14,8 +14,8 @@ Most config values should be self explanatory but here is still an overview what
 | inspectionItem | Item to inspect a block. default minecraft:stick |
 | claimDisplayTime | Time in ticks to display any claims triggered by any means. default 1000 |
 | permissionLevel | Permission level to execute admin commands. default 2 |
-| sellPrice | Define sell price of one claim block. Needs a supported currency mod. -1 = Disabled |
-| buyPrice | Define buy price of one claim block. Needs a supported currency mod. -1 = Disabled |
+| buySellHandler | Define how claim blocks are bought. See below for more info |
+| maxBuyBlocks | Max amount of claim blocks players are able to buy. -1 = No Limit |
 | lenientBlockEntityCheck | If false any block entity will be considered. If true only block entities with inventory will |
 | breakBlockBlacklist | Add block registry names here that should be ignored when breaking blocks (for e.g. grave stones). Also accepts modid so e.g. "minecraft" will ignore all blocks from minecraft |
 | interactBlockBlacklist | Add block registry names here that should be ignored when doing interacting with it (for e.g. grave stones). Also accepts modid so e.g. "minecraft" will ignore all blocks from minecraft |
@@ -79,4 +79,14 @@ In the nether they will not be able to open doors and will always are able to us
 
 ### Buy/Sell Handler:
 
+For `buyType/sellType` there are 3 types you can specify:
+`MONEY`: This needs a compatible currency mod installed
+`ITEM`: Uses an item to buy/sell claimblocks. Specified with the "ingredient" value. Uses vanilla Ingredient so if you dont know how to do it look at vanilla recipe examples.
+`XP`: Uses xp points (not levels) to buy/sell claimblocks.
 
+`buyValue/sellValue`: How much "currency" a claimblock is worth. The final payment will be multiplied by this * \<amount of claimblocks\>
+E.g. a value of 1 means 1 claimblock is worth 1 of whatever the buyType is
+For buying the final amount to pay is rounded up if its not money.
+So if you have a buyValue of 0.5 and you are buying 5 claimblocks which would result in a payment of 2.5 you would need to pay e.g. 3 diamonds for it.
+For selling the final amount is rounded down if its not money.
+So if you have a sellValue of 0.5 and you are selling 5 claimblocks you would only get 5 * 0.5 = 2.5 -> 2 diamonds back
