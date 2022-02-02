@@ -63,3 +63,4 @@ Flan offers various toggable permissions for claim. Here is the list of currentl
 | ANIMALSPAWN | Prevent other spawn in claim | 
 | LIGHTNING | Allow lightning to affect claims e.g. set blocks on fireor affect animals (mobs are excluded) |
 | LOCKITEMS | If items should be locked on death |
+| FAKEPLAYER | If fake players are allowed to interact in the claim. Some mods use the players uuid for the fake player uuid. For those mods this permission does nothing (e.g. ComputerCraft turtles are player bound) |
