@@ -48,6 +48,7 @@ Flan offers various toggable permissions for claim. Here is the list of currentl
 | CANSTAY | Allow players to enter your claim | 
 | TELEPORT | Allow player to teleport to your claim home position |
 | NOHUNGER | Disable hunger |
+| CLAIMMESSAGE | Permission to edit the enter/leave message of the claim |
 
 | Global Permissions Only        | Description           |
 | ------------- |:-------------:|
