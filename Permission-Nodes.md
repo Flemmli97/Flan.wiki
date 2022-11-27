@@ -36,3 +36,4 @@ flan.command.home | Permission to set a claims home
 flan.command.teleport | Permission to teleport to a claims home
 flan.claim.blocks.max | Only with FTBRanks atm: Defines the max claimblocks for a player. The new passive maximum claimblocks for a player is the maximum between this value and the config value
 flan.claims.amount | Only with FTBRanks atm: Defines max claims for a player
+flan.claim.blocks.cap.amount | Temporary limit on claimblocks. Claimblocks will still increase but are not usable till limit is lifted
