@@ -12,7 +12,7 @@ Keep in mind though that the potions are not restricted so this shouldn't be don
 
 ## Disabling/Perma enabling permissions
 
-You can disable/enable permissions and make it so players are not able to change it. See Config for that
+You can disable/enable permissions and make it so players are not able to change it. See [Config](https://github.com/Flemmli97/Flan/wiki/Config#global-permission) for that
 
 ## Admin claims
 
