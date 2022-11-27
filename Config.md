@@ -8,12 +8,18 @@ Most config values should be self explanatory but here is still an overview what
 | minClaimsize | Minimum blocks for a claim to be created. default 100 |
 | defaultClaimDepth | Initial depth of a claim. Auto extends down if player builds below. default 10 |
 | maxClaims | Max amount of claims a player can have. default -1 |
+| defaultClaimName | Default name for claims. Will get passed in the players name. use "%s" to reference it |
+| defaultEnterMessage | Default enter message. Will get passed in the players ("%1$s") name and the current claims ("%2$d") of the player|
+| defaultLeaveMessage | Default leave message |
 | blacklistedWorlds | List of worlds to disable claiming. default [] |
 | worldWhitelist | Change blacklist to whitelist. default false |
 | claimingItem | Specify the claiming item. default minecraft:golden_hoe |
 | inspectionItem | Item to inspect a block. default minecraft:stick |
 | claimDisplayTime | Time in ticks to display any claims triggered by any means. default 1000 |
 | permissionLevel | Permission level to execute admin commands. default 2 |
+| ftbChunksCheck | Check for ftb chunks claims |
+| gomlReservedCheck | Check for goml claims |
+| mineColoniesCheck | Check for minecolonies colony claims |
 | buySellHandler | Define how claim blocks are bought. See below for more info |
 | maxBuyBlocks | Max amount of claim blocks players are able to buy. -1 = No Limit |
 | lenientBlockEntityCheck | If false any block entity will be considered. If true only block entities with inventory will |
