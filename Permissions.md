@@ -49,6 +49,7 @@ Flan offers various toggable permissions for claim. Here is the list of currentl
 | TELEPORT | Allow player to teleport to your claim home position |
 | NOHUNGER | Disable hunger |
 | CLAIMMESSAGE | Permission to edit the enter/leave message of the claim |
+| ARCHEOLOGY | Permission to brush blocks in the claim |
 
 | Global Permissions Only        | Description           |
 | ------------- |:-------------:|
