@@ -14,7 +14,9 @@ Most config values should be self explanatory but here is still an overview what
 | blacklistedWorlds | List of worlds to disable claiming. default [] |
 | worldWhitelist | Change blacklist to whitelist. default false |
 | claimingItem | Specify the claiming item. default minecraft:golden_hoe |
+| claimingNBT | Specify the nbt the claiming item has to contain to count as one. See below for format |
 | inspectionItem | Item to inspect a block. default minecraft:stick |
+| inspectionNBT | Specify the nbt the inspection item has to contain to count as one. See below for format |
 | claimDisplayTime | Time in ticks to display any claims triggered by any means. default 1000 |
 | permissionLevel | Permission level to execute admin commands. default 2 |
 | ftbChunksCheck | Check for ftb chunks claims |
@@ -101,3 +103,18 @@ For buying the final amount to pay is rounded up if its not money.
 So if you have a buyValue of 0.5 and you are buying 5 claimblocks which would result in a payment of 2.5 you would need to pay e.g. 3 diamonds for it.  
 For selling the final amount is rounded down if its not money.  
 So if you have a sellValue of 0.5 and you are selling 5 claimblocks you would only get 5 * 0.5 = 2.5 -> 2 diamonds back  
+
+
+### NBT format:
+
+NBT tags matches the item if the items nbt contain all the key-value pair specified in the config:
+
+E.g. following example checks if the item contains the key "ClaimingTool" and if that key is true
+
+```json
+{
+  "claimingNBT": {
+    "ClaimingTool": true
+  }
+}
+```
