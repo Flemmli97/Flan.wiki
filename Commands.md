@@ -36,4 +36,4 @@ setAdminClaim | Sets a claim to an admin claim
 listAdminClaims | Lists all admin claims in the current world
 adminDelete [all \<player\>] | Force deletes the current claim or deletes all claims from the specified player
 giveClaimBlocks \<amount\> | Gives a player additional claim blocks
-addClaim \<x y z\> \<x y z\> <dimension> <player|+Admin> | Creates a claim with the given positions in the given dimension for the player or as admin claim
+addClaim \<x y z\> \<x y z\> <dimension> <player\|+Admin> | Creates a claim with the given positions in the given dimension for the player or as admin claim
