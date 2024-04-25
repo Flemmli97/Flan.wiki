@@ -67,7 +67,7 @@ Flan offers various toggable permissions for claim. Here is the list of currentl
 | LOCKITEMS | If items should be locked on death |
 | FAKEPLAYER | If fake players are allowed to interact in the claim. Some mods use the players uuid for the fake player uuid. For those mods this permission does nothing (e.g. ComputerCraft turtles are player bound) |
 
-## Custom Permissions:
+## Custom Permissions
 
 Starting with version 1.10.0 all permissions are moved to a datapack system.
 This allows to very easily add custom permissions.
