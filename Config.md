@@ -91,10 +91,27 @@ For `buyType/sellType` there are 3 types you can specify:
 `MONEY`: This needs a compatible currency mod installed  
 `ITEM`: Uses an item to buy/sell claimblocks. Specified with the "ingredient" value. Uses vanilla Ingredient so if you dont know how to do it look at vanilla recipe examples.  
 Example for single item:
-```
+```json
 "ingredient": {
   "item": "minecraft:apple"
 }
+```
+Example for buy ingredient using multiple items:
+```json
+"buyIngredients": [
+      {
+        "amount": 10.0,
+        "ingredient": {
+          "item": "minecraft:iron_ingot"
+        }
+      },
+      {
+        "amount": 5.0,
+        "ingredient": {
+          "item": "minecraft:apple"
+        }
+      }
+    ]
 ```
 `XP`: Uses xp points (not levels) to buy/sell claimblocks.  
 
