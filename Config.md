@@ -90,6 +90,7 @@ In the nether they will not be able to open doors and will always are able to us
 For `buyType/sellType` there are 3 types you can specify:  
 `MONEY`: This needs a compatible currency mod installed  
 `ITEM`: Uses an item to buy/sell claimblocks. Specified with the "ingredient" value. Uses vanilla Ingredient so if you dont know how to do it look at vanilla recipe examples.  
+Buying allows for multiple item types while selling will only allow one item output.  
 Example for single item:
 ```json
 "ingredient": {
