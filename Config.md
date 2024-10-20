@@ -122,6 +122,12 @@ So if you have a buyValue of 0.5 and you are buying 5 claimblocks which would re
 For selling the final amount is rounded down if its not money.  
 So if you have a sellValue of 0.5 and you are selling 5 claimblocks you would only get 5 * 0.5 = 2.5 -> 2 diamonds back  
 
+Note: selling only allows one item so an example would be (the value is defined with sellValue):
+```json
+"sellIngredient":{
+     "item": "minecraft:diamond"
+ }
+``` 
 
 ### NBT format:
 
