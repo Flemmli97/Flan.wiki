@@ -1,6 +1,6 @@
 While the server can add Item/Blocks/Entities to be ignored in a claim you can also do it for a specific claim. For that edit the list of allowed entries via the claim menu.
 
-<img src="../img/allowed_entry.png" width="512" />
+<img src="./img/allowed_entry.png" width="512" />
 
 Following actions can be edited by this:
 * Item Use

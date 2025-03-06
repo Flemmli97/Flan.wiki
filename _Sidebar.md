@@ -1,7 +1,6 @@
 [[Home]]  
 [[Config]]  
 [[Commands]]  
-[[Category]] 
 
 # User Guides
 
