@@ -2,7 +2,7 @@ To get started the first thing you need is the claiming tool.
 By default the tool to create claims is a golden hoe.
 Holding the tool will display your current claim blocks and the amount you used.
 
-<img src="../img/create_claim_1.png" width="512" />
+<img src="./img/create_claim_1.png" width="512" />
 
 To create a claim now right click on one block to select a corner and on another block to set the other corner.
 If it was successful you will get a message that a claim was created, else it will tell you why the creation failed.
