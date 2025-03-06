@@ -11,7 +11,7 @@ To create a custom permission simply create a datapack with a permission `.json`
 For some examples refer to https://github.com/Flemmli97/Flan/tree/HEAD/common/src/generated/resources/data/flan/claim_permissions.  
 The id of the permission then will be `<namespace>/file_name`
 
-You can generate one with [generator](https://flemmli97.github.io/misode.github.io/flan/permission/)
+You can generate one [here](https://flemmli97.github.io/misode.github.io/flan/permission/)
 
 Permissions have following format:
 ```json
@@ -41,7 +41,7 @@ For datapack devs one way to utilize the newly created permission is to add an i
 Common interactions can be assigned new permission based on the value they are using.  
 This is done by defining an `.json` under `data/<namespace>/claim_interactions_override`.
 
-You can generate one with [generator](https://flemmli97.github.io/misode.github.io/flan/override/)
+You can generate one [here](https://flemmli97.github.io/misode.github.io/flan/override/)
 
 The file has following format:
 ```json
