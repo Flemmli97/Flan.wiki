@@ -17,4 +17,4 @@
 
 # Dev
 
-* [[Claim Permissions]]  
+* [[Devs]]  
