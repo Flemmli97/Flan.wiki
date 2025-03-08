@@ -58,9 +58,9 @@ If a permission is defined here that permission will be checked before individua
 For the MOBSPAWN permission to work allowMobSpawnToggle needs to be true (only for version 1.4.0 below).\
 To specify every dimension use "*" instead of "<dimension key>".
 
-For version <= 1.4.0 only false and true are accepted.
-ALLTRUE and ALLTRUE override claim permission (except admin claims) so claims are UNABLE to change the permission for that. 
-If you want to have permissions that apply to the whole world but ARE able to be changed in claims use TRUE or FALSE
+For version <= 1.4.0 only false and true are accepted.  
+ALLTRUE and ALLFALSE override claim permission (except admin claims) so claims are UNABLE to change the permission for that. 
+If you want to have permissions that apply to the whole world but ARE able to be changed in claims use TRUE or FALSE.  
 Admins using /flan adminMode are excempted from this.
 
 To define global permission edit your the globalDefaulPerms in your config to something like this:
