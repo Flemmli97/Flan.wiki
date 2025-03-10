@@ -19,7 +19,7 @@ Permissions have following format:
   "default_value": <true | false>, // Default value this permission should have
   "global": <true | false>, // Whether this permission is global or not. Global permissions are actions without a player or that should not be changeable through player groups (e.g. Wither block breaking permission)
   "gui_item": {
-    "id": "minecraft:chicken_spawn_egg", // The item used in the gui
+    "id": <item>, // The item used in the gui
   },
   "order": <int>, // An ordering for the gui. Permissions are sorted in ascending order there
   "required_mod": <mod> // Optional. Only useful if you ship your thing in some larger context where the mod MIGHT not be present
