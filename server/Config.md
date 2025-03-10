@@ -95,7 +95,7 @@ In the nether they will not be able to open doors and will always are able to us
 ### Buy/Sell Handler:
 
 For `buyType/sellType` there are 3 types you can specify:  
-`MONEY`: This needs a compatible currency mod installed. See [Integration](./server/Integration)  
+`MONEY`: This needs a compatible currency mod installed. See [Integration](./Integration)  
 `ITEM`: Use items to buy/sell claimblocks.  
 `XP`: Uses xp points (not levels) to buy/sell claimblocks.  
 
