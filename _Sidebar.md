@@ -15,6 +15,6 @@
 * [[Integration]]  
 * [[Permission Nodes]]  
 
-# (Datapack/Mod) Dev
+# Datapack/Mod Dev
 
 * [[Custom Permission & Overrides]]  
