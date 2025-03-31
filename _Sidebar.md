@@ -17,4 +17,4 @@
 
 # Dev
 
-* [[Custom Permission and Overrides]]  
+* [[Custom Permission & Overrides]]  
