@@ -5,6 +5,9 @@ Starting with version 1.10.0 all permissions are moved to a datapack system.
 
 You can view all builtin permissions provided by flan under [BuiltinPermission](https://github.com/Flemmli97/Flan/blob/HEAD/common/src/main/java/io/github/flemmli97/flan/api/permission/BuiltinPermission.java)
 
+If you are a mod developer it is recommended to use `datagen` instead of writing json manually. Flan has `DataProviders` you can use.
+Simply extend `ClaimPermissionProvider` or `ClaimPermissionProvider` for that
+
 # Custom Permissions
 
 To create a custom permission simply create a datapack with a permission `.json` located under `/data/<namespace>/claim_permissions`.  
