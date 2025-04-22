@@ -5,7 +5,7 @@ The commands here all require OP
 |Command | Description
 |----|:----|
 reload | Reloads the config ingame
-add \<x y z> \<x y z> \<dimension> \<player | +Admin>| Creates a claim with the given positions, dimension and player (or as an admin claim)
+add \<x y z> \<x y z> \<dimension> \<player \| +Admin>| Creates a claim with the given positions, dimension and player (or as an admin claim)
 unlockDrops \<players> | Unlocks dropped items for the given players
 list \<players> | Lists all claims of the given players
 bypass | Switches to admin mode ignoring all claims
