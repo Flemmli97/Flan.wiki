@@ -19,4 +19,4 @@
 > Currently, there is no built-in feature to disable fall damage in claims. A workaround is giving players in claims resistance 5
 
 ### A block/item/entity is assigned a permission i don't like/feel like doesn't fit. How do I change it?
-> You can change the assigned permission for that. For that out the `Custom Permission & Overrides` tab
+> You can change the assigned permission for that. For that out the [[Custom Permission & Overrides]] tab
