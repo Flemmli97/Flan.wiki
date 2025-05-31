@@ -12,4 +12,4 @@ Following actions can be edited by this:
 Any entry that is in those list will be ignored by the permission check.
 E.g. pigs to the entity attack list will allow anyone to attack pigs inside the claim even if the animal hurt permission is not enabled.
 
-Entries can also accept a tag for ease of usage.
+Entries can also accept a `tags` for ease of usage.
