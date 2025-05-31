@@ -7,7 +7,7 @@ Following actions can be edited by this:
 * Block Break
 * Block Use
 * Entity Attack
-* Entity USe
+* Entity Use
 
 Any entry that is in those list will be ignored by the permission check.
 E.g. pigs to the entity attack list will allow anyone to attack pigs inside the claim even if the animal hurt permission is not enabled.
