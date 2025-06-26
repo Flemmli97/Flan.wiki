@@ -23,7 +23,7 @@ list | Lists all claims you have
 switchMode <DEFAULT \| SUBCLAIM \| DEFAULT_3D \| SUBCLAIM_3D> | Switch between different claiming modes
 buy \<amount\> | Buys \<amount> claimblocks 
 sell \<amount\> | Sells \<amount> claimblocks 
-claimMessage \<enter \| leave> \<title | subtitle> (text \<component> | string \<string>) | Sets the enter/leave messages for claims 
+claimMessage \<enter \| leave> \<title \| subtitle> (text \<component> \| string \<string>) | Sets the enter/leave messages for claims 
 group (add \<name>) | (remove \<name>) | (players \<add \| remove> \<name> \<players>) | Edits the permission groups for a claim
 fakePlayer | Listen to events of fakeplayer allowing you to more easily identify them
 fakePlayer \<add \| remove> \<uuid> | Add/remove fakeplayers to the claim. They will bypass permission checks
