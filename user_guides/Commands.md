@@ -10,7 +10,7 @@ expand \<distance> | Expands the claim you are standing in in the direction you 
 menu | When standing in a claim you have permissions for opens the claim menu
 setHome | Standing in a claim with sufficient permission sets that claims home to the players position
 trapped | If in a claim not owned by the player attempts to teleport the player out of it after 5 seconds
-name <name> | Sets the current claims name
+name \<name\> | Sets the current claims name
 unlockDrops | Unlocks dropped items from death so other players can pick them up too
 personalGroups | Opens the gui to edit personal groups
 info [ALL \| SIMPLE \| GLOBAL \| GROUP] | Prints infos about the claim you're standing in
