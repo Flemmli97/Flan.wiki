@@ -4,7 +4,8 @@ Starting with version 1.10.0 all permissions are moved to a datapack system.
 
 > [!NOTE]
 > If you are on mc versions 1.21.1 below the directory has NO `flan` prefix!  
-> E.g. `/data/<namespace>/claim_permissions` instead of `/data/flan/<namespace>/claim_permissions`
+> So `/data/<namespace>/claim_permissions` instead of `/data/flan/<namespace>/claim_permission`. Old one also uses plural form!
+> And `data/<namespace>/claim_interactions_override` instead of `data/flan/<namespace>/claim_interactions_override`
 > If you are using the datagenerator you need to move the directory 
 > Mods using datagen can simply rerun that
 
@@ -15,9 +16,9 @@ Simply extend `ClaimPermissionProvider` or `ClaimPermissionProvider` for that
 
 # Custom Permissions
 
-To create a custom permission simply create a datapack with a permission `.json` located under `/data/flan/<namespace>/claim_permissions`. 
+To create a custom permission simply create a datapack with a permission `.json` located under `/data/flan/<namespace>/claim_permission`. 
 
-For some examples refer to https://github.com/Flemmli97/Flan/tree/HEAD/common/src/generated/resources/data/flan/claim_permissions.  
+For some examples refer to https://github.com/Flemmli97/Flan/tree/HEAD/common/src/generated/resources/data/flan/claim_permission.  
 The id of the permission then will be `<namespace>/file_name`
 
 You can generate one [here](https://flemmli97.github.io/misode.github.io/flan/permission/)
