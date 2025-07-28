@@ -6,7 +6,7 @@ Starting with version 1.10.0 all permissions are moved to a datapack system.
 > If you are on mc versions 1.21.1 below the directory has NO `flan` prefix!  
 > So `/data/<namespace>/claim_permissions` instead of `/data/flan/<namespace>/claim_permission`. Old one also uses plural form!
 > And `data/<namespace>/claim_interactions_override` instead of `data/flan/<namespace>/claim_interactions_override`
-> If you are using the datagenerator you need to move the directory 
+> If you are using the datagenerator make sure to select the correct version!
 > Mods using datagen can simply rerun that
 
 You can view all builtin permissions provided by flan under [BuiltinPermission](https://github.com/Flemmli97/Flan/blob/HEAD/common/src/main/java/io/github/flemmli97/flan/api/permission/BuiltinPermission.java)
