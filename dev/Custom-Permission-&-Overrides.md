@@ -1,4 +1,3 @@
-
 This page is both for datapack and mod devs that want to add more integration with flan.
 
 Starting with version 1.10.0 all permissions are moved to a datapack system.
@@ -10,7 +9,11 @@ Simply extend `ClaimPermissionProvider` or `ClaimPermissionProvider` for that
 
 # Custom Permissions
 
-To create a custom permission simply create a datapack with a permission `.json` located under `/data/<namespace>/claim_permissions`.  
+To create a custom permission simply create a datapack with a permission `.json` located under `/data/flan/<namespace>/claim_permissions`. 
+
+> [!NOTE]
+> No prefix so `/data/<namespace>/claim_permissions` if you are on mc versions 1.21.1 and below!  
+
 For some examples refer to https://github.com/Flemmli97/Flan/tree/HEAD/common/src/generated/resources/data/flan/claim_permissions.  
 The id of the permission then will be `<namespace>/file_name`
 
@@ -42,7 +45,10 @@ For datapack devs one way to utilize the newly created permission is to add an i
 # Interaction Override
 
 Common interactions can be assigned new permission based on the value they are using.  
-This is done by defining an `.json` under `data/<namespace>/claim_interactions_override`.
+This is done by defining an `.json` under `data/flan/<namespace>/claim_interactions_override`.  
+
+> [!NOTE]
+> No prefix so `data/<namespace>/claim_interactions_override` if you are on mc versions 1.21.1 and below!.
 
 You can generate one [here](https://flemmli97.github.io/misode.github.io/flan/override/)
 
