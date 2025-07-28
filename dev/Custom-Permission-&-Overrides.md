@@ -2,6 +2,12 @@ This page is both for datapack and mod devs that want to add more integration wi
 
 Starting with version 1.10.0 all permissions are moved to a datapack system.
 
+> [!NOTE]
+> If you are on mc versions 1.21.1 below the directory has NO `flan` prefix!  
+> E.g. `/data/<namespace>/claim_permissions` instead of `/data/flan/<namespace>/claim_permissions`
+> If you are using the datagenerator you need to move the directory 
+> Mods using datagen can simply rerun that
+
 You can view all builtin permissions provided by flan under [BuiltinPermission](https://github.com/Flemmli97/Flan/blob/HEAD/common/src/main/java/io/github/flemmli97/flan/api/permission/BuiltinPermission.java)
 
 If you are a mod developer it is recommended to use `datagen` instead of writing json manually. Flan has `DataProviders` you can use.
@@ -10,9 +16,6 @@ Simply extend `ClaimPermissionProvider` or `ClaimPermissionProvider` for that
 # Custom Permissions
 
 To create a custom permission simply create a datapack with a permission `.json` located under `/data/flan/<namespace>/claim_permissions`. 
-
-> [!NOTE]
-> No prefix so `/data/<namespace>/claim_permissions` if you are on mc versions 1.21.1 and below!  
 
 For some examples refer to https://github.com/Flemmli97/Flan/tree/HEAD/common/src/generated/resources/data/flan/claim_permissions.  
 The id of the permission then will be `<namespace>/file_name`
@@ -46,9 +49,6 @@ For datapack devs one way to utilize the newly created permission is to add an i
 
 Common interactions can be assigned new permission based on the value they are using.  
 This is done by defining an `.json` under `data/flan/<namespace>/claim_interactions_override`.  
-
-> [!NOTE]
-> No prefix so `data/<namespace>/claim_interactions_override` if you are on mc versions 1.21.1 and below!.
 
 You can generate one [here](https://flemmli97.github.io/misode.github.io/flan/override/)
 
