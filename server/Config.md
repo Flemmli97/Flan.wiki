@@ -81,13 +81,13 @@ In the nether they will not be able to open doors and will always are able to us
 ```json
 "globalDefaultPerms": {
     "minecraft:overworld": {
-      "OPENCONTAINER": ALLFALSE,
-      "HURTPLAYER": ALLFALSE,
-      "EXPLOSIONS": FALSE
+      "OPENCONTAINER": "ALLFALSE",
+      "HURTPLAYER": "ALLFALSE",
+      "EXPLOSIONS": "FALSE"
     },
     "minecraft:the_nether": {
-      "DOOR": ALLFALSE,
-      "ANVIL": ALLTRUE
+      "DOOR": "ALLFALSE",
+      "ANVIL": "ALLTRUE"
     }
   }
 ```
